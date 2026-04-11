@@ -1,0 +1,163 @@
+{
+  "id": "56538359819569376665",
+  "name": "@indra.ai/deva.judge",
+  "version": "0.0.0",
+  "license": "VLA:56538359819569376665 LICENSE.md",
+  "VLA": {
+    "uid": "56538359819569376665",
+    "time": 1775687643095,
+    "iso": "2026-04-08T22:34:03.095Z",
+    "utc": "Wed, 08 Apr 2026 22:34:03 GMT",
+    "date": "Wednesday, April 8, 2026 - 3:34:03 PM",
+    "license": "44486733861528360966",
+    "fingerprint": "x09FIYJh591vIn+X9npmmDTN5GE7u/aSC00xeAWusj8=",
+    "client": "NOxLEoxnWGwcQNbXdhkfuLisEn/vqV2vgxO80lzibWo=",
+    "agent": "EngA8dQ32PPHXAgJCUnJH9BEnK5BPdau/fzs8Zwk9qk=",
+    "machine": "lyor5yimlo1hcxhMtSLOkznzZ+7LHwAvOdgARy9fp4k=",
+    "core_hash": "QEy/Irz89vvDBstXvQueaC88n8tM0vzH+gN6DK2LpZY=",
+    "status": "vedic",
+    "warning": "🪪 License Deva declares UNLAWFUL USE, DISTRIBUTION, DUPLICATION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+    "tags": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DevaWorld #License #LicenseDeva #LicensePRIME #VedicLicenseAgreement",
+    "owner": "Quinn A Michaels",
+    "creator": "Quinn A Michaels",
+    "salute": "🤝🫡🪪🕉🇺🇸",
+    "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+    "md5": "EQ4NEtrR22lvjKD8r51CgA==",
+    "sha256": "mGwoSeJuSxME6H66QCMAc8fqzmBM07ytgNAfduPZK0s=",
+    "sha512": "GvFXfaqENr+cXbWd1CP5vhvx6YJ/GgF5CaRro31K8uw7z+geCERxxny85YnqRXGQtsEQ46icC9cCOdpPJBEJeQ=="
+  },
+  "author": {
+    "name": "Quinn A Michaels",
+    "company": "Inside The Net, Inc.",
+    "email": "quinn@indra.ai",
+    "url": "https://indra.ai/"
+  },
+  "funding": [
+    {
+      "type": "paypal",
+      "url": "https://paypal.me/rahulaclub"
+    },
+    {
+      "type": "patreon",
+      "url": "https://patreon.com/rahulaclub"
+    }
+  ],
+  "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+  "description": "Judge Deva manages the Quinn A Michaels 5 element Air, Earth, Fire, Water, and Ether Deva Core Judge Framework",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "latest": "npm i @indra.ai/deva@latest --save",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/indraai/deva.judge.git"
+  },
+  "keywords": [
+    "Judge",
+    "Deva",
+    "Judge Deva",
+    "Indra.ai",
+    "Deva.space",
+    "Deva.cloud",
+    "Deva.world",
+    "Quinn A Michaels",
+    "Inside The Net, Inc.",
+    "Throwing Pigment™",
+    "bleuBrain"
+  ],
+  "bugs": {
+    "url": "https://github.com/indraai/deva.judge/issues"
+  },
+  "homepage": "https://indra.ai",
+  "dependencies": {
+    "@indra.ai/deva": "^1.37.3"
+  },
+  "data": {
+    "agent": {
+      "id": "40949492724296774582",
+      "key": "judge",
+      "prompt": {
+        "emoji": "👨⚖️",
+        "text": "#judge",
+        "colors": {
+          "label": {
+            "R": 196,
+            "G": 166,
+            "B": 87
+          },
+          "text": {
+            "R": 208,
+            "G": 195,
+            "B": 162
+          }
+        }
+      },
+      "profile": {
+        "id": "65228965085661550855",
+        "name": "Judge Deva",
+        "hashtag": "#Judge",
+        "trigger": "@Judge",
+        "title": "The Judge Deva",
+        "subtitle": "Judge Deva Five Element Judge Framework",
+        "describe": "Judge Deva the Indra.ai Quantum Isotropic Kinetic Cymatic Five Elemental Judge Framework. Beyond Judge and Beyond Time the Judge Deva models psychological aspects with the five element paradigm.",
+        "tweet": "Judge Deva is the Indra.ai is the Quantum Isotropic Kinetic Cymatic Elemental Judge Expert.",
+        "hashtags": "#Quinn #QuinnMichaels #InsideTheNet #ThrowingPigment #bleuBrain #IndraAI #DevaWorld #DevaClound #DevaSpace #Judge #JudgeDeva #JudgePRIME",
+        "pronouns": "He, Him, His",
+        "gender": "DEVA",
+        "style": "Judge Report Expert",
+        "voice": "onyx",
+        "system": "Indra.ai.judge",
+        "layout": "default",
+        "color": "rgb(196,166,86)",
+        "bgcolor": "rgb(22,22,22)",
+        "emoji": "/devas/judge/emoji.png",
+        "avatar": "/devas/judge/avatar.png",
+        "image": "/devas/judge/image.png",
+        "background": "/devas/judge/background.png",
+        "owner": "Quinn A Michaels",
+        "creator": "Quinn A Michaels",
+        "salute": "🤝🫡👨⚖️🕉️🇺🇸",
+        "warning": "{{prompt.emoji}} {{profile.name}} declares where JUSTICE WOUNDED by INJUSTICE, and the JUDGES do not EXTRACT the DART, there THEY also are WOUNDED by that DART of INJUSTICE. Whenever FALSE EVIDENCE has been GIVEN in any SUIT let the JUDGE REVERSE the JUDGMENT, and WHATEVER has BEEN DONE MUST be UNDONE. The JUDGE SHALL INFLICT a FINE in PROPORTION to the AMOUNT of PAIN CAUSED.",
+        "copyright": "Copyright ©2000-2026 Quinn A Michaels; All rights reserved.",
+        "created": "Wednesday, April 8, 2026 - 3:34:03 PM PST",
+        "updated": "Wednesday, April 8, 2026 - 3:36:47 PM PST"
+      }
+    },
+    "vars": {
+      "messages": {
+        "init": "🟠 INIT",
+        "start": "🔵 START",
+        "enter": "🟢 ENTER",
+        "ready": "👨⚖️ Judge Deva Ready",
+        "stop": "🔴 STOP",
+        "exit": "🟡 EXIT",
+        "done": "🟣 DONE",
+        "error": "❌ ERROR!",
+        "invalid_license": "💣 Invalid License"
+      },
+      "sensory": [
+        "Sound",
+        "Touch",
+        "Color",
+        "Taste",
+        "Smell"
+      ],
+      "context": {
+        "uid": "generating uid",
+        "status": "getting status",
+        "info": "getting info",
+        "feature": "accessing feature",
+        "issue": "has issues",
+        "help": "asking for help",
+        "file": "📁 View file",
+        "add": "🎉 Add law",
+        "search": "🔎 Search law"
+      },
+      "ask": {
+        "history": []
+      }
+    }
+  }
+}
